@@ -1,6 +1,6 @@
-Date:
+Date: 2024-05-13
 
-Time:
+Time: 14:00 - 15:00 CET
 
 Link: 
 
