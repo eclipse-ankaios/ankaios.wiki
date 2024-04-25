@@ -1,8 +1,8 @@
 Date: 2024-05-13
 
-Time: 14:00 - 15:00 CET
+Time: 13:00 - 14:00 CET
 
-Link: 
+Link: https://eclipse.zoom.us/j/82470816219?pwd=J7a6ADpjti56XCL88gVO4rc09weovP.1
 
 The Ankaios community meeting brings committers, contributors and users of Eclipse Ankaios together. All kinds of topics around Ankaios like ideas for new features or problems can be discussed.
 
