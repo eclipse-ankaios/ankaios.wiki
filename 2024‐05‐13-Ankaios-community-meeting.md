@@ -6,6 +6,23 @@ Link: https://eclipse.zoom.us/j/82470816219?pwd=J7a6ADpjti56XCL88gVO4rc09weovP.1
 
 The Ankaios community meeting brings committers, contributors and users of Eclipse Ankaios together. All kinds of topics around Ankaios like ideas for new features or problems can be discussed.
 
+## Participants
+
+* Holger
+* Kaloyan
+* Rostisav
+* Chatree
+* Oliver 
+* Christoph
+* Felix
+* Oliver
+* Wilhelm
+* Hendrik
+* David
+* Ogonna
+* Pawel
+* Ömür
+
 ## Planned Agenda / Minutes
 
 1. Introduction of participants
