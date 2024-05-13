@@ -34,7 +34,7 @@ The Ankaios community meeting brings committers, contributors and users of Eclip
 
 1. Introduction of participants
 
-    >20 Participants in the meeting
+    more than 20 Participants in the meeting
 
 2. What's new in Ankaios v0.3.0?
 
