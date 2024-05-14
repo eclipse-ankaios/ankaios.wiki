@@ -30,7 +30,7 @@ The Ankaios community meeting brings committers, contributors and users of Eclip
 * Yasha
 * Robin
 
-## Planned Agenda / Minutes
+## Agenda / Minutes
 
 1. Introduction of participants
 
