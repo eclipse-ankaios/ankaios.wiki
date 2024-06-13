@@ -17,4 +17,5 @@ The Ankaios community meeting brings committers, contributors and users of Eclip
 3. Show and tell
 
    Possibility for everyone to show what are you working on related to Ankaios. This may include features or usage of Ankaios.
-4. Other topics
+4. Ideas for new features and prioritization
+5. Other topics
