@@ -2,7 +2,7 @@ Date: 2024-12-10
 
 Time: 10:30 - 11:30 CET
 
-Zoom link: to be added
+Zoom link: https://eclipse.zoom.us/j/88355846327?pwd=Ad2AXNDyi2t5v18L3lGTUALDqLJCFg.1
 
 The Ankaios community meeting brings committers, contributors and users of Eclipse Ankaios together. All kinds of topics around Ankaios like ideas for new features or problems can be discussed.
 
