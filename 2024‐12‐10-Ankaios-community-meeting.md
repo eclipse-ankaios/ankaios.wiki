@@ -14,4 +14,10 @@ The Ankaios community meeting brings committers, contributors and users of Eclip
 
 1. Introduction of participants
 2. New features as part of Ankaios v0.5.0
+    * Python SDK
+    * Separated config objects
+    * Fleet management using Ankaios
+    * Listing agents
+    * Get node resource availability
+    * Shell completion
 3. Other topics
