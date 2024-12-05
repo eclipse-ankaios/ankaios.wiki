@@ -13,5 +13,5 @@ The Ankaios community meeting brings committers, contributors and users of Eclip
 ## Agenda / Minutes.
 
 1. Introduction of participants
-2. What's new in Ankaios v0.5.0
+2. New features as part of Ankaios v0.5.0
 3. Other topics
