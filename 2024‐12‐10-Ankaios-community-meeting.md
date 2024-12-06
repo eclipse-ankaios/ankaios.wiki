@@ -20,4 +20,5 @@ The Ankaios community meeting brings committers, contributors and users of Eclip
     * Listing agents
     * Get node resource availability
     * Shell completion
-3. Other topics
+3. Outlook of new features
+4. Other topics
