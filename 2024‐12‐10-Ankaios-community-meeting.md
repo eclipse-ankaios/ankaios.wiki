@@ -21,4 +21,5 @@ The Ankaios community meeting brings committers, contributors and users of Eclip
     * Get node resource availability
     * Shell completion
 3. Outlook of new features
-4. Other topics
+4. Getting involved
+5. Other topics
