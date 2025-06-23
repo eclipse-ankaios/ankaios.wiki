@@ -8,11 +8,18 @@ The Ankaios community meeting brings committers, contributors and users of Eclip
 
 ## Participants
 
+* Mahmoud 
+* Gaby
+* Oliver
+* Christoph
+* Kaloyan
+* Rares
+* Holger
 
 ## Agenda / Minutes
 
 1. Introduction of participants
 2. New features in Ankaios
-3. Features currently being developed
+3. Features currently being developed: Mahmoud picked the [dry-run issue](https://github.com/eclipse-ankaios/ankaios/issues/309)
 4. Getting involved
 
