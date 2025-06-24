@@ -16,4 +16,4 @@ If you want to get involved with Ankaios, take a look at our [documentation](htt
 
 # Slack
 
-Get in contact with the Ankaios community by [joining the Ankaios Slack workspace](https://join.slack.com/t/ankaios/shared_invite/zt-2inyhbehh-iVp3YZD09VIgybv8D1gDpQ).
+Get in contact with the Ankaios community by [joining the Ankaios Slack workspace](https://join.slack.com/t/ankaios/shared_invite/zt-38857n3r5-1nXR7gSAMDtTdYjz_LBmzg).
