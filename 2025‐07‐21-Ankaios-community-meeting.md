@@ -8,13 +8,32 @@ The Ankaios community meeting brings committers, contributors and users of Eclip
 
 ## Participants
 
-* 
+* Holger
+* Kaloyan
+* Christoph
+* Oliver
+* Gaby
+* Rares
+* Keno
+* Badi
 
-## Agenda / Minutes
+## Agenda
 
 1. Introduction of participants
-2. Status upcoming v0.6 release
+2. Status of upcoming v0.6 release
 3. Roadmap
 4. Getting involved
 5. Others
+
+## Minutes
+
+Question: Does Ankaios support updating manifest files?<br/>
+Answer: Yes. If a manifest file is changed and `ank apply <manifest>` is called again, Ankaios will update the resources.
+
+Q: What communication channels does Ankaios support for external communications?<br/>
+A: Ankaios supports IP communication to the outside world and any other communication scheme provided by Linux. If a device is available that can be mounted in the container and used by the workload (for V2X or similar).
+
+Q: When performing a dry-run (see [#309](https://github.com/eclipse-ankaios/ankaios/issues/309)), will Ankaios check the available resources and complain when it does not fit?<br/>
+A: No, Ankaios does not have information about the required resources of a new workload. This could be determined offline and provided as metadata (e.g as tags) to the manifest such that a special workload can check that information and perform required steps (operator pattern).
+
 
