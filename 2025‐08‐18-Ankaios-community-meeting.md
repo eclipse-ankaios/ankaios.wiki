@@ -8,7 +8,10 @@ The Ankaios community meeting brings committers, contributors and users of Eclip
 
 ## Participants
 
-*
+* Holger
+* Oliver
+* Rares
+* Gaby
 
 ## Agenda
 
