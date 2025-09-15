@@ -27,4 +27,5 @@ The Ankaios community meeting brings committers, contributors and users of Eclip
 ## Minutes
 
 * Discussed output format of new dry-run format. Currently table output format is supported in the CLI. JSON would be useful for automation but that can be achieved when using the SDKs. So the Python and Rust SDKs should be adapted to provide the dry-run feature as well.
-* Oliver presented the new containerd runtime feature, which is already present on main but has not been released yet (will be part of v0.7.0).
+* Oliver presented the new containerd runtime feature, which is already present on main but has not been released yet (will be part of v0.7.0). See also [updated documentation](https://eclipse-ankaios.github.io/ankaios/main/usage/installation).
+* Implementing events is currently in progress, see [#450](https://github.com/eclipse-ankaios/ankaios/issues/450).
