@@ -8,7 +8,13 @@ The Ankaios community meeting brings committers, contributors and users of Eclip
 
 ## Participants
 
-* 
+* Holger
+* Kaloyan
+* Oliver
+* Badi
+* Mahmoud
+* Rares
+
 
 ## Agenda
 
@@ -19,3 +25,6 @@ The Ankaios community meeting brings committers, contributors and users of Eclip
 5. Others
 
 ## Minutes
+
+* Discussed output format of new dry-run format. Currently table output format is supported in the CLI. JSON would be useful for automation but that can be achieved when using the SDKs. So the Python and Rust SDKs should be adapted to provide the dry-run feature as well.
+* Oliver presented the new containerd runtime feature, which is already present on main but has not been released yet (will be part of v0.7.0).
