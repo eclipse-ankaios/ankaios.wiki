@@ -8,7 +8,12 @@ The Ankaios community meeting brings committers, contributors and users of Eclip
 
 ## Participants
 
-*
+* Holger
+* Christoph
+* Kaloyan
+* Oliver
+* Rares
+* Gaby
 
 ## Agenda
 
@@ -17,5 +22,3 @@ The Ankaios community meeting brings committers, contributors and users of Eclip
 3. Roadmap
 4. Getting involved
 5. Others
-
-## Minutes
