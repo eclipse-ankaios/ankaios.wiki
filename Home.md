@@ -19,7 +19,7 @@ If you want to get involved with Ankaios, take a look at our [documentation](htt
 * [[2025‐10‐13 Ankaios community meeting]]
 * [[2026‐02‐02 Ankaios community meeting]]
 * [[2026‐03‐03 Ankaios community meeting]]
-
+* [[2026‐06‐22 Ankaios community meeting]]
 
 # Slack
 
